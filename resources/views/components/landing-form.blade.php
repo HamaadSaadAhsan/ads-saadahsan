@@ -23,7 +23,8 @@
                               phone: this.form.phone.replace(/[\s\-\(\)]+/g, ''),
                               consultancy: '{{ $consultancy }}',
                               landing_source: '{{ $source }}',
-                              website_url: this.$refs.hp.value
+                              website_url: this.$refs.hp.value,
+                              'cf-turnstile-response': this.$el.querySelector('[name=cf-turnstile-response]')?.value || ''
                           })
                       });
                       const data = await res.json();
@@ -42,20 +43,23 @@
                       this.errorMsg = 'Network error. Please check your connection and try again.';
                   } finally {
                       this.submitting = false;
+                      window.lfTurnstileReset?.();
                   }
               }
           }"
           x-on:submit.prevent="submit">
 
         <template x-if="success">
-            <div class="alert alert-success alert-dismissible">
+            <div class="alert alert-success alert-dismissible" role="status">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
                 <p>Your form was successfully submitted</p>
                 <button type="button" class="close" data-dismiss="alert">&times;</button>
             </div>
         </template>
 
         <template x-if="errorMsg">
-            <div class="alert alert-danger alert-dismissible">
+            <div class="alert alert-danger alert-dismissible" role="alert">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
                 <p x-text="errorMsg"></p>
                 <button type="button" class="close" data-dismiss="alert">&times;</button>
             </div>
@@ -104,6 +108,9 @@
                 <textarea id="message" name="message" rows="3" placeholder="Any additional details..." x-model="form.message"></textarea>
             </div>
         </div>
+        @if (config('forms.turnstile_site_key'))
+            <div class="lf-turnstile" data-sitekey="{{ config('forms.turnstile_site_key') }}" data-action="ads"></div>
+        @endif
         <button type="submit" class="btn btn-primary form-submit" :disabled="submitting">
             <span x-show="!submitting">{{ $slot->isEmpty() ? 'Check Eligibility' : $slot }}</span>
             <span x-show="submitting" x-cloak>Submitting...</span>

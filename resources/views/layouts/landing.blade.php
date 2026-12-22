@@ -82,6 +82,28 @@
             js.src = 'https://cdn.jsdelivr.net/npm/intl-tel-input@25.11.2/build/js/intlTelInput.min.js';
             js.onload = initPhoneInput;
             document.body.appendChild(js);
+            loadTurnstile();
+        }
+
+        function loadTurnstile() {
+            var box = document.querySelector('#landing-form .lf-turnstile');
+            if (!box) return;
+            var widgetId;
+            window.lfTurnstileReady = function () {
+                widgetId = window.turnstile.render(box, {
+                    sitekey: box.dataset.sitekey,
+                    action: box.dataset.action,
+                    appearance: 'interaction-only',
+                    size: 'flexible'
+                });
+            };
+            window.lfTurnstileReset = function () {
+                if (widgetId !== undefined) window.turnstile.reset(widgetId);
+            };
+            var ts = document.createElement('script');
+            ts.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=lfTurnstileReady';
+            ts.async = true;
+            document.head.appendChild(ts);
         }
 
         var form = document.querySelector('#landing-form');
