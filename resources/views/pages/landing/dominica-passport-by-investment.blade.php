@@ -524,7 +524,7 @@
                 <h1>Dominica Passport by Investment<span>Through Legal Citizenship</span></h1>
                 <p class="dpi-hero-subtitle">Government-Approved Pathway to Obtain a Dominican Passport</p>
                 <p class="dpi-hero-lead">A Dominica passport by investment is issued after an individual legally acquires citizenship of Dominica through the country's government-regulated citizenship by investment program. The passport itself is not purchased directly; it is granted only after citizenship has been formally approved under Dominican national law.</p>
-                <p class="dpi-hero-lead" style="margin-top:-8px">All applications undergo due diligence, regulatory review, and official authorization before citizenship and passport issuance.</p>
+                <p class="dpi-hero-lead" style="margin-top:16px">All applications undergo due diligence, regulatory review, and official authorization before citizenship and passport issuance.</p>
                 <div class="dpi-hero-highlights">
                     <div class="dpi-highlight">
                         <div class="dpi-highlight-icon">

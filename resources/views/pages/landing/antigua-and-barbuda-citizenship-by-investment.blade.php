@@ -400,7 +400,7 @@
                 <h1>Antigua and Barbuda<span>Citizenship by Investment Program</span></h1>
                 <p class="atg-hero-subtitle">A Government-Regulated Pathway to Second Citizenship in Antigua and Barbuda</p>
                 <p class="atg-hero-lead">The Antigua and Barbuda citizenship by investment program is a government-established initiative that allows eligible foreign applicants to acquire citizenship of Antigua and Barbuda through a qualifying economic contribution. The program operates under national legislation and is administered by authorized government authorities.</p>
-                <p class="atg-hero-lead" style="margin-top:-8px">Citizenship is granted only after due diligence screening, background verification, and formal approval by the government.</p>
+                <p class="atg-hero-lead" style="margin-top:16px">Citizenship is granted only after due diligence screening, background verification, and formal approval by the government.</p>
                 <div class="atg-hero-highlights">
                     <div class="atg-highlight">
                         <div class="atg-highlight-icon">

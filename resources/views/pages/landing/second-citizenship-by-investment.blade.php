@@ -679,7 +679,7 @@
                         through a qualifying economic contribution. These programs operate under national legislation
                         and grant citizenship only after due diligence, compliance screening, and official government
                         approval.</p>
-                    <p class="sci-hero-lead">Citizenship is conferred strictly in accordance
+                    <p class="sci-hero-lead" style="margin-top:16px">Citizenship is conferred strictly in accordance
                         with the laws of the issuing country.</p>
                     <div class="sci-hero-highlights">
                         <div class="sci-highlight">

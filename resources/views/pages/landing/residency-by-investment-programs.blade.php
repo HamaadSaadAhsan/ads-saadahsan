@@ -113,7 +113,7 @@
 <h1>Residency by Investment<span>Programs Explained</span></h1>
 <p class="rip-hero-subtitle">Government-Regulated Investment Pathways to Obtain Legal Residence</p>
 <p class="rip-hero-lead">Residency by investment programs are structured immigration pathways established by governments to grant legal residence to eligible foreign nationals in exchange for a qualifying economic contribution. These programs operate under national immigration laws and provide residency status without automatically granting citizenship.</p>
-<p class="rip-hero-lead" style="margin-top:-8px">Residence permits are issued only after documentation review, compliance screening, and formal approval by the relevant immigration authorities.</p>
+<p class="rip-hero-lead" style="margin-top:16px">Residence permits are issued only after documentation review, compliance screening, and formal approval by the relevant immigration authorities.</p>
 <div class="rip-hero-highlights">
     <div class="rip-highlight"><div class="rip-highlight-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zM9.5 18.5l-1-1L11 15l-2.5-2.5 1-1L13 15l-3.5 3.5zm5 0L11 15l3.5-3.5 1 1L13 15l2.5 2.5-1 1z"/></svg></div><span class="rip-highlight-label">Legal Residence Status</span></div>
     <div class="rip-highlight"><div class="rip-highlight-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></div><span class="rip-highlight-label">Investment-Based Eligibility</span></div>

@@ -496,7 +496,7 @@
                 <h1>Turkey Citizenship by<span>Investment Program</span></h1>
                 <p class="trk-hero-subtitle">A Government-Regulated Pathway to Second Citizenship in Turkey</p>
                 <p class="trk-hero-lead">The Turkey citizenship by investment program is a government-established initiative that allows eligible foreign applicants to acquire Turkish citizenship through a qualifying economic contribution. The program operates under national legislation and is administered by authorized government authorities.</p>
-                <p class="trk-hero-lead" style="margin-top:-8px">Citizenship is granted only after regulatory review, documentation verification, and formal approval by the Government of Turkey.</p>
+                <p class="trk-hero-lead" style="margin-top:16px">Citizenship is granted only after regulatory review, documentation verification, and formal approval by the Government of Turkey.</p>
                 <div class="trk-hero-highlights">
                     <div class="trk-highlight">
                         <div class="trk-highlight-icon">

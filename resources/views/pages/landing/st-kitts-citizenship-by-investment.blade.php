@@ -511,7 +511,7 @@
                 <h1>St Kitts Citizenship by<span>Investment Program</span></h1>
                 <p class="stk-hero-subtitle">A Government-Regulated Pathway to Second Citizenship in St. Kitts and Nevis</p>
                 <p class="stk-hero-lead">The St Kitts citizenship by investment program is a government-established initiative that allows eligible foreign applicants to acquire citizenship of St. Kitts and Nevis through a qualifying economic contribution. The program operates under national legislation and is administered by authorized government authorities.</p>
-                <p class="stk-hero-lead" style="margin-top:-8px">Citizenship is granted only after due diligence screening, background verification, and formal approval by the government.</p>
+                <p class="stk-hero-lead" style="margin-top:16px">Citizenship is granted only after due diligence screening, background verification, and formal approval by the government.</p>
                 <div class="stk-hero-highlights">
                     <div class="stk-highlight">
                         <div class="stk-highlight-icon">
