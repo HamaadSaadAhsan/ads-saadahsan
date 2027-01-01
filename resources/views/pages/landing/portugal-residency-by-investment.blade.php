@@ -66,7 +66,7 @@
 .pri-inv-card-icon svg{width:24px;height:24px;color:var(--charcoal)}
 .pri-inv-card-title{font-family:'Cormorant Garamond','Cormorant Garamond Fallback',Georgia,serif;font-size:1.05rem;font-weight:600;color:var(--charcoal);line-height:1.4;margin:0}
 .pri-invest-note{font-size:14px;color:var(--text-muted);line-height:1.7;margin-top:20px;font-style:italic}
-.pri-features{padding:100px 0;background:var(--cream);position:relative}
+.pri-features{padding:100px 0;background:var(--cream);position:relative;overflow:hidden}
 .pri-features::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:400px;height:400px;border-radius:0 0 200px 200px;border:1px solid rgba(128,0,32,.04);pointer-events:none}
 .pri-features-split{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
 .pri-features-panel{background:var(--white);border-radius:0 0 28px 28px;padding:48px 36px;box-shadow:0 20px 60px rgba(0,0,0,.06);border:1px solid rgba(152,131,88,.1);position:relative}
