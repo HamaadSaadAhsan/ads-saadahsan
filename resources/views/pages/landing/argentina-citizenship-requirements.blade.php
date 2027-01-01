@@ -20,9 +20,9 @@
   "@@type": "FAQPage",
   "mainEntity": [
     {"@@type":"Question","name":"How many years do I need to live in Argentina for citizenship?","acceptedAnswer":{"@@type":"Answer","text":"For the standard naturalization route, the current requirement is generally two years of continuous and legal residence immediately before applying."}},
-    {"@@type":"Question","name":"Do investors need two years of residence?","acceptedAnswer":{"@@type":"Answer","text":"The relevant investment provision allows qualifying foreign investors to apply regardless of the length of residence."}},
+    {"@@type":"Question","name":"Do investors need two years of residence?","acceptedAnswer":{"@@type":"Answer","text":"No. There is no minimum period of residence, but investors must hold legal residence in Argentina before citizenship is granted."}},
     {"@@type":"Question","name":"Is citizenship guaranteed after meeting the investment requirement?","acceptedAnswer":{"@@type":"Answer","text":"No. Applications remain subject to assessment and formal government approval."}},
-    {"@@type":"Question","name":"What investment qualifies for Argentina citizenship?","acceptedAnswer":{"@@type":"Answer","text":"The legislation gives the Ministry of Economy responsibility for establishing which investments are considered relevant. Applicants should rely on the program's applicable rules when assessing eligibility."}}
+    {"@@type":"Question","name":"What investment qualifies for Argentina citizenship?","acceptedAnswer":{"@@type":"Answer","text":"Resolution 2274/2026 of the Ministry of Economy sets two options: a non-refundable contribution of US$500,000 to the National Treasury, or at least US$1,000,000 in seven-year national government bonds that pay no interest and cannot be transferred. Family groups can qualify for reduced contributions per person."}}
   ]
 }
 </script>
@@ -90,7 +90,7 @@
             </div>
             <div class="arg-block-body">
                 <p>The investment pathway operates differently.</p>
-                <p>Argentina's law permits a foreign national to apply regardless of the length of residence where the applicant demonstrates that they have made a <strong>relevant investment</strong> in the country. The Ministry of Economy is responsible for determining what investments qualify as relevant.</p>
+                <p>Argentina's law sets no minimum period of residence for a foreign national who makes a <strong>relevant investment</strong> in the country. Under Decree 1531/2026, applicants can apply before investing, but the investment must be completed and legal residence in Argentina held before citizenship is granted. The Ministry of Economy determines what investments qualify as relevant.</p>
                 <p>Applicants are also subject to government assessment and security related review.</p>
             </div>
         </div>
@@ -127,7 +127,7 @@
             </div>
             <div class="arg-faq-item faq-item">
                 <div class="arg-faq-question faq-question">Do investors need two years of residence?<span class="arg-faq-toggle"></span></div>
-                <div class="arg-faq-answer"><div class="arg-faq-answer-inner">The relevant investment provision allows qualifying foreign investors to apply regardless of the length of residence.</div></div>
+                <div class="arg-faq-answer"><div class="arg-faq-answer-inner">No. There is no minimum period of residence, but investors must hold legal residence in Argentina before citizenship is granted.</div></div>
             </div>
             <div class="arg-faq-item faq-item">
                 <div class="arg-faq-question faq-question">Is citizenship guaranteed after meeting the investment requirement?<span class="arg-faq-toggle"></span></div>
@@ -135,7 +135,7 @@
             </div>
             <div class="arg-faq-item faq-item">
                 <div class="arg-faq-question faq-question">What investment qualifies for Argentina citizenship?<span class="arg-faq-toggle"></span></div>
-                <div class="arg-faq-answer"><div class="arg-faq-answer-inner">The legislation gives the Ministry of Economy responsibility for establishing which investments are considered relevant. Applicants should rely on the program's applicable rules when assessing eligibility.</div></div>
+                <div class="arg-faq-answer"><div class="arg-faq-answer-inner">Resolution 2274/2026 of the Ministry of Economy sets two options: a non-refundable contribution of US$500,000 to the National Treasury, or at least US$1,000,000 in seven-year national government bonds that pay no interest and cannot be transferred. Family groups can qualify for reduced contributions per person.</div></div>
             </div>
         </div>
     </div>

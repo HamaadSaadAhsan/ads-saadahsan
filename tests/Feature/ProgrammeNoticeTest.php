@@ -22,7 +22,7 @@ class ProgrammeNoticeTest extends TestCase
     public static function caribbeanPagesProvider(): array
     {
         $dominica = 'The Government of Dominica has announced the closure';
-        $stLucia = 'The St Lucia citizenship by investment program is expected to stop';
+        $stLucia = 'The St Lucia Citizenship by Investment Unit has announced';
 
         return [
             'antigua' => ['/antigua-and-barbuda-citizenship-by-investment', 'The Antigua and Barbuda citizenship by investment program will continue'],
@@ -56,5 +56,42 @@ class ProgrammeNoticeTest extends TestCase
         $response->assertOk();
         $response->assertDontSee('Q4 2026');
         $this->assertSame(3, substr_count($response->getContent(), 'An official opening date for applications has not yet been confirmed.'));
+    }
+
+    /**
+     * @return array<string, array{string}>
+     */
+    public static function argentinaInvestorPagesProvider(): array
+    {
+        return [
+            'citizenship by investment' => ['/argentina-citizenship-by-investment'],
+            'citizenship requirements' => ['/argentina-citizenship-requirements'],
+            'citizenship' => ['/argentina-citizenship'],
+            'immigration' => ['/argentina-immigration'],
+            'nationality' => ['/argentina-nationality'],
+            'argentinian passport' => ['/argentinian-passport'],
+        ];
+    }
+
+    #[DataProvider('argentinaInvestorPagesProvider')]
+    public function test_argentina_page_states_the_investor_residence_rule(string $uri): void
+    {
+        $response = $this->get($uri);
+
+        $response->assertOk();
+        $response->assertSee('before citizenship is granted');
+        $response->assertDontSee('regardless of');
+    }
+
+    public function test_argentina_pages_state_the_qualifying_amounts(): void
+    {
+        foreach (['/argentina-citizenship-by-investment', '/argentina-citizenship-requirements'] as $uri) {
+            $this->get($uri)->assertSee('US$500,000')->assertSee('US$1,000,000');
+        }
+    }
+
+    public function test_general_citizenship_page_states_the_caribbean_deadline(): void
+    {
+        $this->get('/citizenship-by-investment')->assertSee('31 January 2029');
     }
 }

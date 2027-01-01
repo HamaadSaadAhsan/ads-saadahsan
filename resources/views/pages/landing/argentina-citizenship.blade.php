@@ -80,7 +80,7 @@
             </div>
             <div class="arg-block-body">
                 <p>Argentina's citizenship framework also provides a pathway for foreign nationals who make an investment officially considered relevant.</p>
-                <p>This provision can apply regardless of the applicant's period of residence, subject to investment qualification, government assessment and approval.</p>
+                <p>This route has no minimum period of residence, but investors must hold legal residence in Argentina before citizenship is granted. It remains subject to investment qualification, government assessment and approval.</p>
             </div>
         </div>
     </div>
