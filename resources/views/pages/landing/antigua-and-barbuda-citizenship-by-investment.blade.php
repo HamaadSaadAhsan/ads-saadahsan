@@ -432,6 +432,8 @@
     </div>
 </section>
 
+<x-programme-notice programme="antigua" />
+
 @endsection
 
 @section('content')

@@ -571,6 +571,8 @@
     </div>
 </section>
 
+<x-programme-notice programme="st-lucia" />
+
 @endsection
 
 @section('content')

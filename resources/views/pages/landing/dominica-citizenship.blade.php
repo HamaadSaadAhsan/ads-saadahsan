@@ -624,6 +624,8 @@
     </div>
 </section>
 
+<x-programme-notice programme="dominica" />
+
 @endsection
 
 @section('content')

@@ -543,6 +543,8 @@
     </div>
 </section>
 
+<x-programme-notice programme="st-kitts" />
+
 @endsection
 
 @section('content')
