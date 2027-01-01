@@ -14,7 +14,7 @@
 <meta name="twitter:title" content="Portugal Residency by Investment | Legal Residence Through Investment">
 <meta name="twitter:description" content="Learn about Portugal residency by investment programs offering legal residence under government-regulated immigration pathways.">
 <script type="application/ld+json">{"@@context":"https://schema.org","@@type":"WebPage","name":"Portugal Residency by Investment | Legal Residence Through Investment","description":"Learn about Portugal residency by investment programs offering legal residence under government-regulated immigration pathways.","url":"https://ads.saadahsan.com/portugal-residency-by-investment","publisher":{"@@type":"Organization","name":"Saad Ahsan Residency & Citizenship","url":"https://saadahsan.com"}}</script>
-<script type="application/ld+json">{"@@context":"https://schema.org","@@type":"FAQPage","mainEntity":[{"@@type":"Question","name":"Is Portugal residency by investment legal?","acceptedAnswer":{"@@type":"Answer","text":"Yes. It operates under Portuguese immigration legislation and is regulated by government authorities."}},{"@@type":"Question","name":"Does residency grant citizenship automatically?","acceptedAnswer":{"@@type":"Answer","text":"No. Residency does not automatically provide citizenship unless separate naturalization requirements are met."}},{"@@type":"Question","name":"Can family members be included?","acceptedAnswer":{"@@type":"Answer","text":"Yes. Eligible applicants may include immediate family members under one structured application."}},{"@@type":"Question","name":"Is government approval required?","acceptedAnswer":{"@@type":"Answer","text":"Yes. All applications are subject to formal review and approval."}}]}</script>
+<script type="application/ld+json">{"@@context":"https://schema.org","@@type":"FAQPage","mainEntity":[{"@@type":"Question","name":"Is Portugal residency by investment legal?","acceptedAnswer":{"@@type":"Answer","text":"Yes. It operates under Portuguese immigration legislation and is regulated by government authorities."}},{"@@type":"Question","name":"Does residency grant citizenship automatically?","acceptedAnswer":{"@@type":"Answer","text":"No. Citizenship requires a separate naturalization application, generally after 7 years of legal residence for nationals of EU and Portuguese-speaking countries, or 10 years for other nationals."}},{"@@type":"Question","name":"Can family members be included?","acceptedAnswer":{"@@type":"Answer","text":"Yes. Eligible applicants may include immediate family members under one structured application."}},{"@@type":"Question","name":"Is government approval required?","acceptedAnswer":{"@@type":"Answer","text":"Yes. All applications are subject to formal review and approval."}}]}</script>
 @endpush
 
 @section('hero')
@@ -154,9 +154,9 @@
 <div class="pri-steps">
     <div class="pri-step"><div class="pri-step-num">01</div><div class="pri-step-title">Initial Eligibility Assessment</div></div>
     <div class="pri-step"><div class="pri-step-num">02</div><div class="pri-step-title">Selection of an Approved Investment Category</div></div>
-    <div class="pri-step"><div class="pri-step-num">03</div><div class="pri-step-title">Submission of Required Documentation</div></div>
-    <div class="pri-step"><div class="pri-step-num">04</div><div class="pri-step-title">Government Compliance and Background Checks</div></div>
-    <div class="pri-step"><div class="pri-step-num">05</div><div class="pri-step-title">Completion of Qualifying Investment</div></div>
+    <div class="pri-step"><div class="pri-step-num">03</div><div class="pri-step-title">Completion of Qualifying Investment</div></div>
+    <div class="pri-step"><div class="pri-step-num">04</div><div class="pri-step-title">Submission of Required Documentation</div></div>
+    <div class="pri-step"><div class="pri-step-num">05</div><div class="pri-step-title">Government Compliance and Background Checks</div></div>
     <div class="pri-step"><div class="pri-step-num">06</div><div class="pri-step-title">Issuance of Residence Permit</div></div>
 </div>
 <p class="pri-step-close">Each application is reviewed individually in accordance with immigration legislation.</p>
@@ -208,7 +208,7 @@
 <div class="section-header"><h2>Portugal Residency by Investment FAQs</h2></div>
 <div class="pri-faq-list">
     <div class="pri-faq-item faq-item active"><div class="pri-faq-question faq-question">Is Portugal residency by investment legal?<span class="pri-faq-toggle"></span></div><div class="pri-faq-answer"><div class="pri-faq-answer-inner">Yes. It operates under Portuguese immigration legislation and is regulated by government authorities.</div></div></div>
-    <div class="pri-faq-item faq-item"><div class="pri-faq-question faq-question">Does residency grant citizenship automatically?<span class="pri-faq-toggle"></span></div><div class="pri-faq-answer"><div class="pri-faq-answer-inner">No. Residency does not automatically provide citizenship unless separate naturalization requirements are met.</div></div></div>
+    <div class="pri-faq-item faq-item"><div class="pri-faq-question faq-question">Does residency grant citizenship automatically?<span class="pri-faq-toggle"></span></div><div class="pri-faq-answer"><div class="pri-faq-answer-inner">No. Citizenship requires a separate naturalization application, generally after 7 years of legal residence for nationals of EU and Portuguese-speaking countries, or 10 years for other nationals.</div></div></div>
     <div class="pri-faq-item faq-item"><div class="pri-faq-question faq-question">Can family members be included?<span class="pri-faq-toggle"></span></div><div class="pri-faq-answer"><div class="pri-faq-answer-inner">Yes. Eligible applicants may include immediate family members under one structured application.</div></div></div>
     <div class="pri-faq-item faq-item"><div class="pri-faq-question faq-question">Is government approval required?<span class="pri-faq-toggle"></span></div><div class="pri-faq-answer"><div class="pri-faq-answer-inner">Yes. All applications are subject to formal review and approval.</div></div></div>
 </div></div></section>
