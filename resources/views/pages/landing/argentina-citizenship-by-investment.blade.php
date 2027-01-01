@@ -19,7 +19,7 @@
   "@@context": "https://schema.org",
   "@@type": "FAQPage",
   "mainEntity": [
-    {"@@type":"Question","name":"Has Argentina launched Citizenship by Investment?","acceptedAnswer":{"@@type":"Answer","text":"Yes. The government announced the program's launch on October 2, 2026, with applications expected to become operational during Q4 2026."}},
+    {"@@type":"Question","name":"Has Argentina launched Citizenship by Investment?","acceptedAnswer":{"@@type":"Answer","text":"Yes. The government announced the program's launch on October 2, 2026. The Ministry of Economy set the qualifying investments in Resolution 2274/2026, published on December 29, 2026. An official opening date for applications has not yet been confirmed."}},
     {"@@type":"Question","name":"Does investment automatically grant citizenship?","acceptedAnswer":{"@@type":"Answer","text":"No. Applicants remain subject to assessment, due diligence and final government approval."}},
     {"@@type":"Question","name":"Is residence required for qualifying investors?","acceptedAnswer":{"@@type":"Answer","text":"The relevant investment provision permits eligible foreign investors to seek citizenship regardless of the length of residence."}},
     {"@@type":"Question","name":"Who makes the final decision?","acceptedAnswer":{"@@type":"Answer","text":"The National Directorate of Migration makes the final decision after the prescribed review process."}}
@@ -40,7 +40,7 @@
                 <h1>Argentina Citizenship by Investment Program</h1>
                 <h2 class="arg-hero-subtitle">A New Investment Pathway to Argentine Citizenship</h2>
                 <p class="arg-hero-lead">Argentina Citizenship by Investment is an official framework allowing qualifying foreign investors to apply for Argentine citizenship after making an investment considered relevant under Argentine law.</p>
-                <p class="arg-hero-lead">The Government of Argentina announced the launch of the program on October 2, 2026, with applications expected to become operational during Q4 2026.</p>
+                <p class="arg-hero-lead">The Government of Argentina announced the launch of the program on October 2, 2026. The Ministry of Economy set the qualifying investments in Resolution 2274/2026, published on December 29, 2026. An official opening date for applications has not yet been confirmed.</p>
             </div>
             <x-landing-form
                 source="argentina-citizenship-by-investment"
@@ -123,7 +123,7 @@
         <div class="arg-faq-list">
             <div class="arg-faq-item faq-item active">
                 <div class="arg-faq-question faq-question">Has Argentina launched Citizenship by Investment?<span class="arg-faq-toggle"></span></div>
-                <div class="arg-faq-answer"><div class="arg-faq-answer-inner">Yes. The government announced the program's launch on October 2, 2026, with applications expected to become operational during Q4 2026.</div></div>
+                <div class="arg-faq-answer"><div class="arg-faq-answer-inner">Yes. The government announced the program's launch on October 2, 2026. The Ministry of Economy set the qualifying investments in Resolution 2274/2026, published on December 29, 2026. An official opening date for applications has not yet been confirmed.</div></div>
             </div>
             <div class="arg-faq-item faq-item">
                 <div class="arg-faq-question faq-question">Does investment automatically grant citizenship?<span class="arg-faq-toggle"></span></div>

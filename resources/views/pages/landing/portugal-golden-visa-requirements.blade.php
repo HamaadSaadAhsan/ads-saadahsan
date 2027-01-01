@@ -115,7 +115,7 @@
 <h1>Portugal Golden Visa<span>Requirements Explained</span></h1>
 <p class="pgr-hero-subtitle">Eligibility Criteria Defined Under Portuguese Immigration Law</p>
 <p class="pgr-hero-lead">The Portugal Golden Visa requirements are established under national immigration legislation to determine eligibility for residency by investment. Applicants must meet specific legal and financial criteria defined by Portuguese authorities before a residence permit can be granted.</p>
-<p class="pgr-hero-lead" style="margin-top:-8px">All applications are reviewed individually to ensure compliance with regulatory standards.</p>
+<p class="pgr-hero-lead" style="margin-top:16px">All applications are reviewed individually to ensure compliance with regulatory standards.</p>
 <div class="pgr-hero-markers">
     <div class="pgr-marker"><span class="pgr-marker-label">Legal Eligibility Criteria</span><span class="pgr-marker-sub">Defined by Law</span></div>
     <div class="pgr-marker"><span class="pgr-marker-label">Documentation Standards</span><span class="pgr-marker-sub">Official Review</span></div>

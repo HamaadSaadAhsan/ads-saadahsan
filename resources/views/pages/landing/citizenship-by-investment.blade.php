@@ -733,7 +733,7 @@
                 <h1>Citizenship by<span>Investment</span></h1>
                 <p class="cbi-hero-subtitle">A Legal Path to Second Citizenship</p>
                 <p class="cbi-hero-lead">Citizenship by Investment is a government-regulated pathway that allows eligible individuals and families to obtain legal second citizenship through a qualifying economic contribution. These programs are established by national authorities and operate under defined legislative frameworks.</p>
-                <p class="cbi-hero-lead" style="margin-top:-8px">Citizenship is granted only after regulatory review, due diligence, and approval by the respective government.</p>
+                <p class="cbi-hero-lead" style="margin-top:16px">Citizenship is granted only after regulatory review, due diligence, and approval by the respective government.</p>
                 <div class="cbi-hero-highlights">
                     <div class="cbi-highlight">
                         <div class="cbi-highlight-icon">

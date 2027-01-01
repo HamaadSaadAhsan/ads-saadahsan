@@ -557,7 +557,7 @@
                 <h1>Citizenship Through Investment<span>A Legal Route to Second Citizenship</span></h1>
                 <p class="cti-hero-subtitle">Government-Regulated Investment Programs for Acquiring Citizenship</p>
                 <p class="cti-hero-lead">Citizenship through investment is a lawful process established by sovereign governments that allows eligible individuals and families to obtain second citizenship by making a qualifying investment. These programs operate under national legislation and grant citizenship only after regulatory review, background checks, and official approval.</p>
-                <p class="cti-hero-lead" style="margin-top:-8px">Second citizenship obtained through investment is issued by the respective country in accordance with its legal framework.</p>
+                <p class="cti-hero-lead" style="margin-top:16px">Second citizenship obtained through investment is issued by the respective country in accordance with its legal framework.</p>
                 <div class="cti-hero-highlights">
                     <div class="cti-highlight">
                         <div class="cti-highlight-icon">

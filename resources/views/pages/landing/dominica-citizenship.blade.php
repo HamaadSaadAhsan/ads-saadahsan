@@ -592,7 +592,7 @@
                 <h1>Dominica Citizenship and<span>Legal Nationality Pathways</span></h1>
                 <p class="dmc-hero-subtitle">Understanding Citizenship Laws of the Commonwealth of Dominica</p>
                 <p class="dmc-hero-lead">Dominica citizenship refers to the legal nationality granted by the Commonwealth of Dominica under its constitutional and legislative framework. Citizenship provides individuals with recognized national status, legal rights, and responsibilities defined by Dominican law.</p>
-                <p class="dmc-hero-lead" style="margin-top:-8px">Citizenship is conferred only through lawful procedures established by the government of Dominica.</p>
+                <p class="dmc-hero-lead" style="margin-top:16px">Citizenship is conferred only through lawful procedures established by the government of Dominica.</p>
                 <div class="dmc-hero-highlights">
                     <div class="dmc-highlight">
                         <div class="dmc-highlight-icon">
@@ -623,6 +623,8 @@
         </div>
     </div>
 </section>
+
+<x-programme-notice programme="dominica" />
 
 @endsection
 

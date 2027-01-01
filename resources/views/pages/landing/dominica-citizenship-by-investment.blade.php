@@ -523,7 +523,7 @@
                 <h1>Dominica Citizenship by<span>Investment Program</span></h1>
                 <p class="dom-hero-subtitle">A Government-Regulated Pathway to Second Citizenship in Dominica</p>
                 <p class="dom-hero-lead">The Dominica Citizenship by Investment program is a government-established initiative that allows eligible foreign applicants to obtain citizenship of Dominica through a qualifying economic contribution. The program operates under national legislation and is administered by authorized government bodies.</p>
-                <p class="dom-hero-lead" style="margin-top:-8px">Citizenship is granted only after due diligence screening, background verification, and formal approval by the government of Dominica.</p>
+                <p class="dom-hero-lead" style="margin-top:16px">Citizenship is granted only after due diligence screening, background verification, and formal approval by the government of Dominica.</p>
                 <div class="dom-hero-highlights">
                     <div class="dom-highlight">
                         <div class="dom-highlight-icon">
@@ -554,6 +554,8 @@
         </div>
     </div>
 </section>
+
+<x-programme-notice programme="dominica" />
 
 @endsection
 

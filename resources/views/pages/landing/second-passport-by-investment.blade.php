@@ -678,7 +678,7 @@
                         acquires citizenship of another country through a government-approved investment program. These
                         programs operate under national legislation and grant citizenship only after due diligence,
                         regulatory review, and formal approval by the issuing state.</p>
-                    <p class="spi-hero-lead" style="margin-top:-8px">A second passport is issued only once citizenship
+                    <p class="spi-hero-lead" style="margin-top:16px">A second passport is issued only once citizenship
                         status has been lawfully conferred.</p>
                     <div class="spi-hero-highlights">
                         <div class="spi-highlight">

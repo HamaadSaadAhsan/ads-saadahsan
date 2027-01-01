@@ -116,7 +116,7 @@
 <h1>Residency by Investment<span>Programs Explained</span></h1>
 <p class="rsi-hero-subtitle">Government-Regulated Pathways to Obtain Legal Residence</p>
 <p class="rsi-hero-lead">Residency by investment refers to structured government programs that grant legal residence to foreign nationals in exchange for a qualifying investment. These programs operate under national immigration laws and provide residency status without automatically granting citizenship.</p>
-<p class="rsi-hero-lead" style="margin-top:-8px">Residence is granted only after regulatory review, documentation verification, and formal approval by the issuing country.</p>
+<p class="rsi-hero-lead" style="margin-top:16px">Residence is granted only after regulatory review, documentation verification, and formal approval by the issuing country.</p>
 <div class="rsi-hero-highlights">
     <div class="rsi-highlight"><div class="rsi-highlight-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg></div><span class="rsi-highlight-label">Government-Regulated Status</span></div>
     <div class="rsi-highlight"><div class="rsi-highlight-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg></div><span class="rsi-highlight-label">Investment-Based Eligibility</span></div>

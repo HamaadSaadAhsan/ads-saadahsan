@@ -544,7 +544,7 @@
                 <h1>St Lucia Citizenship by<span>Investment Program</span></h1>
                 <p class="stl-hero-subtitle">A Government-Regulated Pathway to Second Citizenship in Saint Lucia</p>
                 <p class="stl-hero-lead">The St Lucia citizenship by investment program is a government-established initiative that allows eligible foreign applicants to acquire citizenship of Saint Lucia through a qualifying economic contribution. The program operates under national legislation and is administered by authorized government authorities.</p>
-                <p class="stl-hero-lead" style="margin-top:-8px">Citizenship is granted only after due diligence screening, background verification, and formal approval by the government.</p>
+                <p class="stl-hero-lead" style="margin-top:16px">Citizenship is granted only after due diligence screening, background verification, and formal approval by the government.</p>
                 <div class="stl-hero-highlights">
                     <div class="stl-highlight">
                         <div class="stl-highlight-icon">
@@ -575,6 +575,8 @@
         </div>
     </div>
 </section>
+
+<x-programme-notice programme="st-lucia" />
 
 @endsection
 

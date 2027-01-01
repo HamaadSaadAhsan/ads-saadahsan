@@ -464,7 +464,7 @@
                 <h1>Second Passport Through<span>Legal Citizenship Programs</span></h1>
                 <p class="spp-hero-subtitle">Government-Approved Pathways to Acquire a Second Nationality</p>
                 <p class="spp-hero-lead">A second passport is issued when an individual legally acquires citizenship of another country under its national laws. Governments that operate regulated citizenship programs may grant eligible applicants second nationality following due diligence, verification, and approval procedures.</p>
-                <p class="spp-hero-lead" style="margin-top:-8px">A second passport is not a travel document obtained independently, but a result of lawful citizenship granted by a sovereign state.</p>
+                <p class="spp-hero-lead" style="margin-top:16px">A second passport is not a travel document obtained independently, but a result of lawful citizenship granted by a sovereign state.</p>
                 <div class="spp-hero-highlights">
                     <div class="spp-highlight">
                         <div class="spp-highlight-icon">
