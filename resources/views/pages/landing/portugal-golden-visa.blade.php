@@ -20,7 +20,7 @@
   "@@type": "FAQPage",
   "mainEntity": [
     {"@@type":"Question","name":"Is the Portugal Golden Visa legal?","acceptedAnswer":{"@@type":"Answer","text":"Yes. It is a government-regulated residency by investment program established under Portuguese law."}},
-    {"@@type":"Question","name":"Does the Portugal Golden Visa grant citizenship?","acceptedAnswer":{"@@type":"Answer","text":"No. It grants residency. Citizenship may require separate naturalization requirements under Portuguese law."}},
+    {"@@type":"Question","name":"Does the Portugal Golden Visa grant citizenship?","acceptedAnswer":{"@@type":"Answer","text":"No. It grants residency. Citizenship requires a separate naturalization application, generally after 7 years of legal residence for nationals of EU and Portuguese-speaking countries, or 10 years for other nationals."}},
     {"@@type":"Question","name":"Can family members be included?","acceptedAnswer":{"@@type":"Answer","text":"Yes. Eligible applicants may include immediate family members under one structured application."}},
     {"@@type":"Question","name":"Is government approval required?","acceptedAnswer":{"@@type":"Answer","text":"Yes. All applications are subject to official review and approval."}}
   ]
@@ -279,18 +279,18 @@
             </div>
             <div class="pgv-cascade-card">
                 <div class="pgv-cascade-num">03</div>
+                <div class="pgv-cascade-title">Investment Completion</div>
+                <p class="pgv-cascade-desc">Completion of qualifying investment</p>
+            </div>
+            <div class="pgv-cascade-card">
+                <div class="pgv-cascade-num">04</div>
                 <div class="pgv-cascade-title">Documentation</div>
                 <p class="pgv-cascade-desc">Submission of required documentation</p>
             </div>
             <div class="pgv-cascade-card">
-                <div class="pgv-cascade-num">04</div>
+                <div class="pgv-cascade-num">05</div>
                 <div class="pgv-cascade-title">Government Review</div>
                 <p class="pgv-cascade-desc">Government review and compliance verification</p>
-            </div>
-            <div class="pgv-cascade-card">
-                <div class="pgv-cascade-num">05</div>
-                <div class="pgv-cascade-title">Investment Completion</div>
-                <p class="pgv-cascade-desc">Completion of qualifying investment</p>
             </div>
             <div class="pgv-cascade-card">
                 <div class="pgv-cascade-num">06</div>
@@ -361,7 +361,7 @@
             </div>
             <div class="pgv-faq-item faq-item">
                 <div class="pgv-faq-question faq-question">Does the Portugal Golden Visa grant citizenship?<span class="pgv-faq-toggle"></span></div>
-                <div class="pgv-faq-answer"><div class="pgv-faq-answer-inner">No. It grants residency. Citizenship may require separate naturalization requirements under Portuguese law.</div></div>
+                <div class="pgv-faq-answer"><div class="pgv-faq-answer-inner">No. It grants residency. Citizenship requires a separate naturalization application, generally after 7 years of legal residence for nationals of EU and Portuguese-speaking countries, or 10 years for other nationals.</div></div>
             </div>
             <div class="pgv-faq-item faq-item">
                 <div class="pgv-faq-question faq-question">Can family members be included?<span class="pgv-faq-toggle"></span></div>
