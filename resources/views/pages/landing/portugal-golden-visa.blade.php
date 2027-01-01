@@ -209,6 +209,8 @@
     </div>
 </section>
 
+<x-programme-notice programme="portugal" />
+
 @endsection
 
 @section('content')
