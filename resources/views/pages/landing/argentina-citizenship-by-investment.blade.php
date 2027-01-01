@@ -21,7 +21,7 @@
   "mainEntity": [
     {"@@type":"Question","name":"Has Argentina launched Citizenship by Investment?","acceptedAnswer":{"@@type":"Answer","text":"Yes. The government announced the program's launch on October 2, 2026. The Ministry of Economy set the qualifying investments in Resolution 2274/2026, published on December 29, 2026. An official opening date for applications has not yet been confirmed."}},
     {"@@type":"Question","name":"Does investment automatically grant citizenship?","acceptedAnswer":{"@@type":"Answer","text":"No. Applicants remain subject to assessment, due diligence and final government approval."}},
-    {"@@type":"Question","name":"Is residence required for qualifying investors?","acceptedAnswer":{"@@type":"Answer","text":"The relevant investment provision permits eligible foreign investors to seek citizenship regardless of the length of residence."}},
+    {"@@type":"Question","name":"Is residence required for qualifying investors?","acceptedAnswer":{"@@type":"Answer","text":"Yes. There is no minimum period of residence, but investors must hold legal residence in Argentina before citizenship is granted."}},
     {"@@type":"Question","name":"Who makes the final decision?","acceptedAnswer":{"@@type":"Answer","text":"The National Directorate of Migration makes the final decision after the prescribed review process."}}
   ]
 }
@@ -39,7 +39,7 @@
                 <div class="arg-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
                 <h1>Argentina Citizenship by Investment Program</h1>
                 <h2 class="arg-hero-subtitle">A New Investment Pathway to Argentine Citizenship</h2>
-                <p class="arg-hero-lead">Argentina Citizenship by Investment is an official framework allowing qualifying foreign investors to apply for Argentine citizenship after making an investment considered relevant under Argentine law.</p>
+                <p class="arg-hero-lead">Argentina Citizenship by Investment is an official framework allowing qualifying foreign investors to apply for Argentine citizenship based on an investment considered relevant under Argentine law.</p>
                 <p class="arg-hero-lead">The Government of Argentina announced the launch of the program on October 2, 2026. The Ministry of Economy set the qualifying investments in Resolution 2274/2026, published on December 29, 2026. An official opening date for applications has not yet been confirmed.</p>
             </div>
             <x-landing-form
@@ -64,8 +64,8 @@
                 <h3>What Is Argentina Citizenship by Investment?</h3>
             </div>
             <div class="arg-block-body">
-                <p>Argentina's citizenship legislation allows foreigners who demonstrate that they have made a relevant investment in the country to apply for Argentine citizenship regardless of their length of residence.</p>
-                <p>The Ministry of Economy determines which investments qualify as relevant, while the Citizenship by Investment Programs Agency is responsible for administering the investment citizenship framework.</p>
+                <p>Argentina's citizenship legislation allows foreigners who make a relevant investment in the country to obtain Argentine citizenship without a minimum period of residence. Under Decree 1531/2026, they must hold legal residence in Argentina before citizenship is granted.</p>
+                <p>The Ministry of Economy determines which investments qualify as relevant. Resolution 2274/2026 sets two options: a non-refundable contribution of US$500,000 to the National Treasury, or at least US$1,000,000 in seven-year national government bonds that pay no interest and cannot be transferred. Family groups can qualify for reduced contributions per person. The Citizenship by Investment Programs Agency is responsible for administering the investment citizenship framework.</p>
             </div>
         </div>
     </div>
@@ -82,7 +82,7 @@
             <div class="arg-block-body">
                 <p>The regulatory framework provides for a structured government assessment:</p>
                 <ol class="arg-steps">
-                    <li>Complete a qualifying relevant investment</li>
+                    <li>Choose a qualifying investment and prove it, or commit to it with proof of funds</li>
                     <li>Submit the citizenship application</li>
                     <li>Investment qualification is assessed</li>
                     <li>Government agencies conduct required checks</li>
@@ -90,7 +90,7 @@
                     <li>National Directorate of Migration reviews the case</li>
                     <li>Citizenship is approved or rejected</li>
                 </ol>
-                <p class="arg-note">The final citizenship decision remains with the National Directorate of Migration.</p>
+                <p class="arg-note">The investment must be completed, and legal residence in Argentina held, before citizenship is granted. The final citizenship decision remains with the National Directorate of Migration.</p>
             </div>
         </div>
     </div>
@@ -131,7 +131,7 @@
             </div>
             <div class="arg-faq-item faq-item">
                 <div class="arg-faq-question faq-question">Is residence required for qualifying investors?<span class="arg-faq-toggle"></span></div>
-                <div class="arg-faq-answer"><div class="arg-faq-answer-inner">The relevant investment provision permits eligible foreign investors to seek citizenship regardless of the length of residence.</div></div>
+                <div class="arg-faq-answer"><div class="arg-faq-answer-inner">Yes. There is no minimum period of residence, but investors must hold legal residence in Argentina before citizenship is granted.</div></div>
             </div>
             <div class="arg-faq-item faq-item">
                 <div class="arg-faq-question faq-question">Who makes the final decision?<span class="arg-faq-toggle"></span></div>

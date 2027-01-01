@@ -80,7 +80,7 @@
                 <h3>Argentinian Passport Through Citizenship by Investment</h3>
             </div>
             <div class="arg-block-body">
-                <p>Argentina now has a legal framework through which a foreign national who makes an investment considered relevant can apply for citizenship without the standard residence period applying to that route.</p>
+                <p>Argentina now has a legal framework through which a foreign national who makes an investment considered relevant can apply for citizenship without completing the standard two-year residence period. Legal residence in Argentina must still be held before citizenship is granted.</p>
                 <p>This is a <strong>citizenship application pathway</strong>, not a direct passport purchase.</p>
             </div>
         </div>

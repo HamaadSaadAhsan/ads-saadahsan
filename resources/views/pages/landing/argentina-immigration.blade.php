@@ -80,7 +80,7 @@
             </div>
             <div class="arg-block-body">
                 <p>Argentina has also created a citizenship route specifically connected with relevant investment.</p>
-                <p>Under this framework, a qualifying foreign investor may apply for citizenship regardless of the length of residence, distinguishing this route from standard residence based naturalization.</p>
+                <p>Under this framework, a qualifying foreign investor does not need two years of residence, unlike standard naturalization, but must hold legal residence in Argentina before citizenship is granted.</p>
             </div>
         </div>
     </div>

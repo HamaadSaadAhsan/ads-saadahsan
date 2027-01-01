@@ -21,7 +21,7 @@
   "mainEntity": [
     {"@@type":"Question","name":"Can foreigners acquire Argentina nationality?","acceptedAnswer":{"@@type":"Answer","text":"Yes. Foreign nationals may qualify under Argentina's applicable citizenship laws."}},
     {"@@type":"Question","name":"Can investors apply for Argentina nationality?","acceptedAnswer":{"@@type":"Answer","text":"Yes. Current legislation provides a citizenship pathway for foreigners who make a qualifying relevant investment."}},
-    {"@@type":"Question","name":"Is residence always required?","acceptedAnswer":{"@@type":"Answer","text":"Not under the relevant investment provision. The law allows qualifying investors to seek citizenship regardless of the duration of residence."}}
+    {"@@type":"Question","name":"Is residence always required?","acceptedAnswer":{"@@type":"Answer","text":"Yes, but the period differs. Standard naturalization generally requires two years. Qualifying investors have no minimum period, but must hold legal residence in Argentina before citizenship is granted."}}
   ]
 }
 </script>
@@ -64,7 +64,7 @@
             </div>
             <div class="arg-block-body">
                 <p>One standard naturalization route applies to foreign adults who have maintained continuous and legal residence in Argentina for two years immediately before applying.</p>
-                <p>Current law also provides a separate route for foreigners who can demonstrate a relevant investment, regardless of the duration of their residence.</p>
+                <p>Current law also provides a separate route for foreigners who make a relevant investment. It has no minimum period of residence, but legal residence in Argentina must be held before citizenship is granted.</p>
             </div>
         </div>
     </div>
@@ -120,7 +120,7 @@
             </div>
             <div class="arg-faq-item faq-item">
                 <div class="arg-faq-question faq-question">Is residence always required?<span class="arg-faq-toggle"></span></div>
-                <div class="arg-faq-answer"><div class="arg-faq-answer-inner">Not under the relevant investment provision. The law allows qualifying investors to seek citizenship regardless of the duration of residence.</div></div>
+                <div class="arg-faq-answer"><div class="arg-faq-answer-inner">Yes, but the period differs. Standard naturalization generally requires two years. Qualifying investors have no minimum period, but must hold legal residence in Argentina before citizenship is granted.</div></div>
             </div>
         </div>
     </div>

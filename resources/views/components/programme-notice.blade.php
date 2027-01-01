@@ -5,7 +5,7 @@
         'st-kitts' => 'The St Kitts and Nevis citizenship by investment program is scheduled to close on 1 January 2030. New applications will be accepted until 31 January 2029, while applications submitted before the deadline may continue to be processed until 31 December 2029.',
         'antigua' => 'The Antigua and Barbuda citizenship by investment program will continue accepting new applications until 31 January 2029. Existing applications may be processed until 31 December 2029, with the program officially ending on 1 January 2030.',
         'dominica' => 'The Government of Dominica has announced the closure of its citizenship by investment program from 1 January 2030. New applications will be accepted until 31 January 2029, with application processing continuing until 31 December 2029.',
-        'st-lucia' => 'The St Lucia citizenship by investment program is expected to stop accepting new applications after 31 January 2029 and close on 1 January 2030. The proposed closure timeline remains subject to ongoing discussions and agreed conditions.',
+        'st-lucia' => 'The St Lucia Citizenship by Investment Unit has announced that new applications will be accepted until 31 January 2029. Applications received by then may be processed until 31 December 2029, with the program closing on 1 January 2030. Discussions with the European Commission are continuing.',
     ];
 @endphp
 

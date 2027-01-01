@@ -863,7 +863,7 @@
             <div class="cbi-program-card">
                 <div class="cbi-program-region">Caribbean</div>
                 <h3>Caribbean Citizenship by Investment Programs</h3>
-                <p>Several Caribbean nations operate legally established Citizenship by Investment programs that provide second citizenship following approved economic contribution and due diligence clearance.</p>
+                <p>Several Caribbean nations operate legally established Citizenship by Investment programs that provide second citizenship following approved economic contribution and due diligence clearance. Antigua and Barbuda, Dominica, St Kitts and Nevis, and St Lucia have announced that they will stop accepting new applications after 31 January 2029.</p>
             </div>
             <div class="cbi-program-card">
                 <div class="cbi-program-region">Global</div>
