@@ -138,6 +138,8 @@
                 subtitle="Share your details and our experts will assess your eligibility."
             >Check Eligibility</x-landing-form></div></div></section>
 
+<x-programme-notice programme="portugal" />
+
 @endsection
 
 @section('content')
